@@ -31,8 +31,8 @@ A simple hacking toolkit for Kali Linux.
 ## 🚀 Installation
 
 ```bash
-git clone https://github.com/rkzdevv/htool.git
-cd htool
+git clone https://github.com/rkzdevv/Htool-A-Cybersecurity-Toolkit-for-Kali-Linux.git
+cd Htool-A-Cybersecurity-Toolkit-for-Kali-Linux
 chmod +x htool.sh
 ./htool.sh
 
